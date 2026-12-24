@@ -92,8 +92,8 @@ This repository is intended for **showcasing the features and design** of the Ha
 
 If you are a recruiter, client, or collaborator interested in the full implementation:
 
-📩 **Email:** [shahreyarhabibi@gmail.com](mailto:shahreyarhabibi@gmail.com)  
-💼 LinkedIn: https://www.linkedin.com/in/ali-reza-habibi/
+📩 **Email:** [contact@ahabibi.dev](mailto:contact@ahabibi.dev)  
+💼 LinkedIn: https://www.linkedin.com/in/ahabibidev/
 
 ---
 
