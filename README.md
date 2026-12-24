@@ -5,12 +5,12 @@ Welcome to the **Habibi Hospital Management System (HMS)** – a comprehensive, 
 > ⚠️ **Note:** This is a **portfolio/demo repository** showcasing the features and structure of the Habibi HMS project. The actual source code is **not included** for licensing and security reasons.
 
 If you're interested in seeing the full working version or collaborating on the project, feel free to contact me:  
-📧 **shahreyarhabibi@gmail.com**
+📧 **contact@ahabibi.dev**
 
 ## 🌐 Live Demo
 
 Check out the live demo of Habibi HMS here:  
-[https://habibihospital.great-site.net/](https://habibihospital.great-site.net/)
+[https://hospital.ahabibi.dev/](https://hospital.ahabibi.dev/)
 
 ---
 
